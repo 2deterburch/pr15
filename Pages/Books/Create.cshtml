@@ -1,0 +1,25 @@
+﻿@page
+@model LibraryRazorApp.Pages.Books.CreateModel
+
+<h1>Create Book</h1>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="BookDto.Title" class="form-label"></label>
+        <input asp-for="BookDto.Title" class="form-control" />
+        <span asp-validation-for="BookDto.Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="BookDto.Author" class="form-label"></label>
+        <input asp-for="BookDto.Author" class="form-control" />
+        <span asp-validation-for="BookDto.Author" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Create</button>
+    <a asp-page="Index" class="btn btn-secondary">Back</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

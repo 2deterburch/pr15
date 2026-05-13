@@ -1,0 +1,11 @@
+﻿@page "{id:int}"
+@model LibraryRazorApp.Pages.Books.DetailsModel
+
+<h1>Book Details</h1>
+
+<div>
+    <p><strong>Title:</strong> @Model.Book.Title</p>
+    <p><strong>Author:</strong> @Model.Book.Author</p>
+</div>
+
+<a asp-page="Index" class="btn btn-secondary">Back</a>

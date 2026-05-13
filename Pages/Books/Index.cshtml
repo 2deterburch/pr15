@@ -1,0 +1,31 @@
+﻿@page
+@model LibraryRazorApp.Pages.Books.IndexModel
+
+<h1>Books</h1>
+
+<p>
+    <a asp-page="Create" class="btn btn-primary">Create New Book</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Author</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var book in Model.Books)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.Author</td>
+                <td>
+                    <a asp-page="Details" asp-route-id="@book.Id">Details</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
